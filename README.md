@@ -1,5 +1,7 @@
 # diorama-homepage
 
+English | [简体中文](README.zh-CN.md)
+
 A personal homepage that is itself a Three.js 3D diorama world: a miniature
 waterside city you travel through station by station, with entrances leading
 to five standalone content pages (about / work / journey / notes / contact).
