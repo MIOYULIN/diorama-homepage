@@ -1,0 +1,14 @@
+    <main id="main" tabindex="-1">
+      <div class="strip" data-room="{{area}}">
+        <img src="./area-{{area}}.webp" alt="{{roomName}}">
+        <canvas id="interior" aria-label="{{roomName}}"></canvas>
+        <a href="{{returnLink}}">{{ArrowLeft}} {{returnWorld}}</a>
+        <span class="place">{{roomName}}</span>
+        <button hidden type="button" id="expand" aria-label="{{expandWorld}}" title="{{expandWorld}}">{{Maximize}}{{Minimize}}</button>
+      </div>
+      {{body}}
+    </main>
+    <footer class="footer section-shell">
+      <a class="footer-brand" href="{{returnLink}}"><img src="./favicon.svg" alt="" width="28" height="28">{{name}}</a><span>© {{year}} · {{footer}}</span
+      ><a class="back-top" href="{{returnLink}}">{{returnWorld}} {{ArrowUpRight}}</a>
+    </footer>

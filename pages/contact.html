@@ -1,0 +1,59 @@
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner section-shell">
+          <div class="contact-copy">
+            {{contactHeading}}
+            <p>{{contact}}</p>
+            <a
+              class="email-link"
+              id="email-link"
+              href="mailto:{{email}}">{{email}} {{ArrowUpRight}}</a>
+            <div class="social-links" id="social-links">{{social}}</div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label
+              >{{nameLabel}}<input
+                name="name"
+                autocomplete="name"
+                required
+                minlength="2"
+                placeholder="{{namePlaceholder}}"
+                aria-describedby="name-error" /><span
+                class="field-error"
+                id="name-error"
+              ></span></label
+            ><label
+              >{{emailLabel}}<input
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                placeholder="{{emailPlaceholder}}"
+                aria-describedby="email-error" /><span
+                class="field-error"
+                id="email-error"
+              ></span></label
+            ><label
+              >{{messageLabel}}<textarea
+                name="message"
+                required
+                minlength="10"
+                rows="3"
+                placeholder="{{messagePlaceholder}}"
+                aria-describedby="message-error"
+              ></textarea
+              ><span class="field-error" id="message-error"></span
+            ></label>
+            <div class="form-end">
+              <p
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+              >{{formNote}}</p>
+              <button class="button-primary" type="submit" disabled>
+                {{formSend}} {{Send}}
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>

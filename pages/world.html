@@ -1,0 +1,22 @@
+    <div class="world-stage" role="img" aria-label="{{sceneDescription}}">
+      <canvas id="world-canvas"></canvas>
+      <div class="world-fallback" id="world-fallback">
+        <picture><source media="(orientation:portrait)" srcset="./entrance-narrow.webp"><img src="./entrance.webp" alt="" /></picture>
+      </div>
+    </div>
+    <aside class="world-hud" aria-label="{{progress}}">
+      <button class="lamp" id="lamp" type="button" hidden aria-pressed="false">{{Lightbulb}}<span role="status"></span></button>
+      <span id="world-stage-label">{{firstNumber}}</span>
+      <div class="world-progress"><span id="world-progress-bar"></span></div>
+      <span>{{stationCount}}</span>
+      <span id="figure">{{firstStation}}</span>
+    </aside>
+    <main id="main" tabindex="-1">{{body}}{{portals}}</main>
+    <nav id="island-map" aria-label="{{stationsLabel}}">{{stationsNav}}</nav>
+    <div class="scene-tools">
+      <span id="scene-hint"></span>
+      <button id="survey" type="button" aria-label="{{survey}}" title="{{survey}}" aria-pressed="false">{{Map}}{{X}}</button>
+      <button id="wave" type="button" hidden aria-label="{{waveLabel}}" title="{{waveLabel}}">{{Waves}}</button>
+      <button id="reset" type="button" aria-label="{{resetLabel}}" title="{{resetLabel}}">{{LocateFixed}}</button>
+      <button id="play" type="button" aria-label="{{pause}}" title="{{pause}}" hidden>{{Pause}}{{Play}}</button>
+    </div>
